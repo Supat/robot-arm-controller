@@ -9,23 +9,39 @@
 /* Begin PBXBuildFile section */
 		0FA5E54185AA08C493DA8EAB /* FutabaRS in Frameworks */ = {isa = PBXBuildFile; productRef = 294924FC3889077DBDB99E5F /* FutabaRS */; };
 		24DEDD95B6A866D47BAED7BA /* TrignoEMG in Frameworks */ = {isa = PBXBuildFile; productRef = 0DF72C3C8B06B456F0404D4B /* TrignoEMG */; };
+		39786EA59A4EBC61774E1659 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BBF9FA8EEBD75FDAC3F60C9 /* SettingsStore.swift */; };
+		53CC1509AB6F29C08676B3C7 /* Robot Arm.icon in Resources */ = {isa = PBXBuildFile; fileRef = 8ADAA5603330FC9101638DCB /* Robot Arm.icon */; };
 		540833940740C570A3991BBC /* AssistArmCore in Frameworks */ = {isa = PBXBuildFile; productRef = DF9F08966144B35023411594 /* AssistArmCore */; };
+		545E86F2887406E7E3B3741A /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E9CC76FC8CB37EF7AD038E3 /* AppModel.swift */; };
 		54BABB9C8139EFA11191D3DA /* AssistArmApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3BCDB70C7FD303F7236684 /* AssistArmApp.swift */; };
 		5848A81A90927A533FE05F4D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FA68E8795B605B65B3628D /* ContentView.swift */; };
+		58EAD376B2A92EC5B4FA3957 /* ModelParameters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295321AFE0CFAB3BC6BE8145 /* ModelParameters.swift */; };
 		59949F9CB23986FF7441FBD0 /* LiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB783C0E193D0EC7FF1D9782 /* LiveView.swift */; };
+		8D10527D33896306A3F0204C /* EventLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A3B57EABF79C6B2AF615CD0 /* EventLog.swift */; };
+		9FE9774FCF19BBCF457F5298 /* ControlRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0060B3385A8B908FF45E000 /* ControlRunner.swift */; };
 		AAAE597807C43C4BFABF63E3 /* LSLEMG in Frameworks */ = {isa = PBXBuildFile; productRef = D636A040ABCAEE642DB40697 /* LSLEMG */; };
+		B0E6C634339135F17B9D2F01 /* CalibrationRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6313DF98EEFDB4783F3FCD07 /* CalibrationRunner.swift */; };
+		D4C1951114E09F8D36AC3509 /* EMGLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAD982B58F57C5E61B0BFAA7 /* EMGLink.swift */; };
+		D535BA3E4CA6B88883B5D1A9 /* ServoLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697CEC7D664A40C1C9F2DE5A /* ServoLink.swift */; };
 		DAEB4EE1AF16DF7A763802CA /* PlotBuffers.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA851B761D48DDD3510A0212 /* PlotBuffers.swift */; };
-		E8B49EE5090388197D8D0A2E /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49AD41A2F726E8B0800FDBE /* AppModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0BBF9FA8EEBD75FDAC3F60C9 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		295321AFE0CFAB3BC6BE8145 /* ModelParameters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelParameters.swift; sourceTree = "<group>"; };
+		2A3B57EABF79C6B2AF615CD0 /* EventLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLog.swift; sourceTree = "<group>"; };
 		2F3BCDB70C7FD303F7236684 /* AssistArmApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistArmApp.swift; sourceTree = "<group>"; };
-		4BC69D1746DBEA17FEF1A631 /* AssistArmKit */ = {isa = PBXFileReference; lastKnownFileType = folder; path = AssistArmKit; sourceTree = SOURCE_ROOT; };
+		4BC69D1746DBEA17FEF1A631 /* AssistArmKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AssistArmKit; path = AssistArmKit; sourceTree = SOURCE_ROOT; };
+		6313DF98EEFDB4783F3FCD07 /* CalibrationRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationRunner.swift; sourceTree = "<group>"; };
+		697CEC7D664A40C1C9F2DE5A /* ServoLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServoLink.swift; sourceTree = "<group>"; };
+		7E9CC76FC8CB37EF7AD038E3 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		8ADAA5603330FC9101638DCB /* Robot Arm.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = "Robot Arm.icon"; sourceTree = "<group>"; };
 		B09AD231B6A9F8E128CCADC1 /* AssistArm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AssistArm.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B6FA68E8795B605B65B3628D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		CB783C0E193D0EC7FF1D9782 /* LiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveView.swift; sourceTree = "<group>"; };
-		D49AD41A2F726E8B0800FDBE /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D0060B3385A8B908FF45E000 /* ControlRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlRunner.swift; sourceTree = "<group>"; };
 		DA851B761D48DDD3510A0212 /* PlotBuffers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlotBuffers.swift; sourceTree = "<group>"; };
+		DAD982B58F57C5E61B0BFAA7 /* EMGLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EMGLink.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,13 +70,29 @@
 		21FBBB8E6A8290178D554B54 /* AssistArmApp */ = {
 			isa = PBXGroup;
 			children = (
-				D49AD41A2F726E8B0800FDBE /* AppModel.swift */,
 				2F3BCDB70C7FD303F7236684 /* AssistArmApp.swift */,
 				B6FA68E8795B605B65B3628D /* ContentView.swift */,
 				CB783C0E193D0EC7FF1D9782 /* LiveView.swift */,
 				DA851B761D48DDD3510A0212 /* PlotBuffers.swift */,
+				867238A27A222525F1AD4BA0 /* Model */,
 			);
 			path = AssistArmApp;
+			sourceTree = "<group>";
+		};
+		45D0B8B45A0F529A5E7836ED /* app-icon */ = {
+			isa = PBXGroup;
+			children = (
+				8ADAA5603330FC9101638DCB /* Robot Arm.icon */,
+			);
+			path = "app-icon";
+			sourceTree = "<group>";
+		};
+		54870AAA36706086D64CE641 /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				45D0B8B45A0F529A5E7836ED /* app-icon */,
+			);
+			path = assets;
 			sourceTree = "<group>";
 		};
 		57A7AC03899C3DFCB73979B0 /* Packages */ = {
@@ -76,8 +108,33 @@
 			children = (
 				21FBBB8E6A8290178D554B54 /* AssistArmApp */,
 				57A7AC03899C3DFCB73979B0 /* Packages */,
+				D19DD25176F3CA2FCEB8EB6F /* robot-arm-controller */,
 				0DF4D4EA36D7C0A8E261A392 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		867238A27A222525F1AD4BA0 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				7E9CC76FC8CB37EF7AD038E3 /* AppModel.swift */,
+				6313DF98EEFDB4783F3FCD07 /* CalibrationRunner.swift */,
+				D0060B3385A8B908FF45E000 /* ControlRunner.swift */,
+				DAD982B58F57C5E61B0BFAA7 /* EMGLink.swift */,
+				2A3B57EABF79C6B2AF615CD0 /* EventLog.swift */,
+				295321AFE0CFAB3BC6BE8145 /* ModelParameters.swift */,
+				697CEC7D664A40C1C9F2DE5A /* ServoLink.swift */,
+				0BBF9FA8EEBD75FDAC3F60C9 /* SettingsStore.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D19DD25176F3CA2FCEB8EB6F /* robot-arm-controller */ = {
+			isa = PBXGroup;
+			children = (
+				54870AAA36706086D64CE641 /* assets */,
+			);
+			name = "robot-arm-controller";
+			path = ..;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -88,6 +145,7 @@
 			buildConfigurationList = 144A38ACBBF9B7F2FF4AAF3A /* Build configuration list for PBXNativeTarget "AssistArm" */;
 			buildPhases = (
 				8A8908250A3AA0ACE6A6E519 /* Sources */,
+				F837391D22C7738F5CB08FEC /* Resources */,
 				178D2114C1E3B8379FCA6D43 /* Frameworks */,
 			);
 			buildRules = (
@@ -142,16 +200,34 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		F837391D22C7738F5CB08FEC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				53CC1509AB6F29C08676B3C7 /* Robot Arm.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		8A8908250A3AA0ACE6A6E519 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E8B49EE5090388197D8D0A2E /* AppModel.swift in Sources */,
+				545E86F2887406E7E3B3741A /* AppModel.swift in Sources */,
 				54BABB9C8139EFA11191D3DA /* AssistArmApp.swift in Sources */,
+				B0E6C634339135F17B9D2F01 /* CalibrationRunner.swift in Sources */,
 				5848A81A90927A533FE05F4D /* ContentView.swift in Sources */,
+				9FE9774FCF19BBCF457F5298 /* ControlRunner.swift in Sources */,
+				D4C1951114E09F8D36AC3509 /* EMGLink.swift in Sources */,
+				8D10527D33896306A3F0204C /* EventLog.swift in Sources */,
 				59949F9CB23986FF7441FBD0 /* LiveView.swift in Sources */,
+				58EAD376B2A92EC5B4FA3957 /* ModelParameters.swift in Sources */,
 				DAEB4EE1AF16DF7A763802CA /* PlotBuffers.swift in Sources */,
+				D535BA3E4CA6B88883B5D1A9 /* ServoLink.swift in Sources */,
+				39786EA59A4EBC61774E1659 /* SettingsStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -296,15 +372,15 @@
 		71483D4B19ED96E5E54066B1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Robot Arm";
 				CODE_SIGN_ENTITLEMENTS = AssistArmApp/AssistArm.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Assist Arm";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Assist Arm connects to the Trigno Control Utility and to servo bridges on your local network.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -318,15 +394,15 @@
 		D2DF84048CAEA6C94FE37938 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "Robot Arm";
 				CODE_SIGN_ENTITLEMENTS = AssistArmApp/AssistArm.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEAD_CODE_STRIPPING = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Assist Arm";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Assist Arm connects to the Trigno Control Utility and to servo bridges on your local network.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",

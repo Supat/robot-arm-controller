@@ -4,6 +4,9 @@ options:
   deploymentTarget:
     macOS: "14.0"
   createIntermediateGroups: true
+  # With the settings below, matches what Xcode 27's "update to recommended settings" wrote,
+  # so regenerating the project does not undo it.
+  xcodeVersion: "27.0"
 
 packages:
   AssistArmKit:
@@ -17,6 +20,10 @@ settings:
     SWIFT_VERSION: "6.0"
     MARKETING_VERSION: "0.1"
     CURRENT_PROJECT_VERSION: "1"
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    STRING_CATALOG_GENERATE_SYMBOLS: YES
 
 targets:
   AssistArm:
@@ -25,6 +32,10 @@ targets:
     sources:
       - path: AssistArmApp
         excludes: [AssistArm.entitlements]
+      # App icon, edited in Icon Composer.
+      - path: "../assets/app-icon/Robot Arm.icon"
+        type: file
+        buildPhase: resources
     dependencies:
       - package: AssistArmKit
         product: AssistArmCore
@@ -36,16 +47,26 @@ targets:
         product: LSLEMG
     entitlements:
       path: AssistArmApp/AssistArm.entitlements
+      # XcodeGen rewrites the entitlements file from this list, so entitlements belong here.
+      properties:
+        # The app is signed to run locally (no team) and the embedded liblsl framework has its own
+        # ad hoc signature. Under the hardened runtime, release builds refuse to load it
+        # ("different Team IDs") unless library validation is off.
+        com.apple.security.cs.disable-library-validation: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.supatsaetia.assistarm
         PRODUCT_NAME: AssistArm
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Assist Arm
-        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.medical
+        ASSETCATALOG_COMPILER_APPICON_NAME: "Robot Arm"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
         INFOPLIST_KEY_NSHumanReadableCopyright: ""
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Assist Arm connects to the Trigno Control Utility and to servo bridges on your local network.
         ENABLE_HARDENED_RUNTIME: YES
         # Embedded frameworks (liblsl) live in Contents/Frameworks.
-        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks"
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
     scheme:
       testTargets: []
