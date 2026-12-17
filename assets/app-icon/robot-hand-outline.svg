@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Outline glyph on a transparent canvas, one colour, for use as an Icon Composer layer. -->
+  <g transform="translate(70 20)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Fingers, each with two joints -->
+    <rect x="291" y="236" width="70" height="240" rx="35"/>
+    <line x1="291" y1="380" x2="361" y2="380" stroke-linecap="butt"/>
+    <line x1="291" y1="303.2" x2="361" y2="303.2" stroke-linecap="butt"/>
+    <rect x="415" y="176" width="70" height="300" rx="35"/>
+    <line x1="415" y1="356" x2="485" y2="356" stroke-linecap="butt"/>
+    <line x1="415" y1="260" x2="485" y2="260" stroke-linecap="butt"/>
+    <rect x="539" y="206" width="70" height="270" rx="35"/>
+    <line x1="539" y1="368" x2="609" y2="368" stroke-linecap="butt"/>
+    <line x1="539" y1="281.6" x2="609" y2="281.6" stroke-linecap="butt"/>
+    <rect x="663" y="276" width="70" height="200" rx="35"/>
+    <line x1="663" y1="396" x2="733" y2="396" stroke-linecap="butt"/>
+    <line x1="663" y1="332" x2="733" y2="332" stroke-linecap="butt"/>
+    <!-- Thumb, with one joint -->
+    <g transform="rotate(-30 160 670)">
+      <rect x="125" y="585" width="70" height="170" rx="35"/>
+      <line x1="125" y1="672" x2="195" y2="672" stroke-linecap="butt"/>
+    </g>
+    <!-- Palm, solid -->
+    <rect x="291" y="540" width="442" height="300" rx="90" fill="#000000"/>
+  </g>
+</svg>
